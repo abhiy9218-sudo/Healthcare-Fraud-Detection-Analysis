@@ -22,36 +22,36 @@ Healthcare fraud is a major challenge for insurance companies and healthcare pro
 
 > PSQL
 
-duplicate claim IDS
-missing values 
-replace missing categorical values 
-analysis main fraud KPIs 
-fraud and non-fraud comparison 
-fraud by provider 
-fraud by specialty 
-fraud by insurance type 
-fraud by state 
-fraud by claim status 
-fraud by visit type 
-fraud by diagnosis and procedure 
-fraud by age group 
-fraud by submission - delay group 
-monthly fraud trend 
-create a provider risk view 
+- duplicate claim IDS
+- missing values 
+- replace missing categorical values 
+- analysis main fraud KPIs 
+- fraud and non-fraud comparison 
+- fraud by provider 
+- fraud by specialty 
+- fraud by insurance type 
+- fraud by state 
+- fraud by claim status 
+- fraud by visit type 
+- raud by diagnosis and procedure 
+- fraud by age group 
+- fraud by submission - delay group 
+- monthly fraud trend 
+- create a provider risk view 
 
 > PYTHON
 
- data quality analysis 
- cleaning the dataset
- Create analytical groups
- calculate KPIs
- Fraud summary by category 
- creating visualizations 
- Fraud distribution
- claim - amount comparison 
- Fraud rate by specialty
- Monthly fraud trend 
- Correlation heatmap 
+- data quality analysis 
+- cleaning the dataset
+- Create analytical groups
+- calculate KPIs
+- Fraud summary by category 
+- creating visualizations 
+- Fraud distribution
+- claim - amount comparison 
+- Fraud rate by specialty
+- Monthly fraud trend 
+- Correlation heatmap 
  
 > POWER BI
 
@@ -164,7 +164,7 @@ This dashboard helps healthcare organizations and insurance providers:
 The Healthcare Fraud Detection Dashboard demonstrates how data analytics can be used to identify fraudulent claims, monitor provider behavior, and assess risk within healthcare systems. By analyzing claim patterns, provider specialties, fraud rates, and suspicious claim amounts, the dashboard enables organizations to improve fraud detection, reduce financial losses, and strengthen healthcare claim management processes.
 
 
-## 👨‍💻 Author
+> Author
 
 Abhishek Yadav 
 
